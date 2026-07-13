@@ -1,0 +1,11 @@
+{
+  "rules": {
+    "enrollment_sessions": {
+      "$session_id": {
+        ".read": "auth != null || true",
+        ".write": "auth != null || true",
+        ".indexOn": ["expires_at", "created_at"]
+      }
+    }
+  }
+}

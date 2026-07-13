@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NRG Energy Enrollment</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="chat-container">
+        <div class="header">
+            <h1>NRG Energy Enrollment</h1>
+            <div class="progress">
+                <span>Step <span id="current-step">1</span>/4</span>
+            </div>
+        </div>
+
+        <div id="messages" class="messages-container">
+            <!-- Messages will appear here -->
+        </div>
+
+        <div class="input-container">
+            <input
+                type="text"
+                id="message-input"
+                placeholder="Type your message..."
+                autocomplete="off"
+            >
+            <button id="send-btn">Send</button>
+        </div>
+
+        <div class="footer">
+            <p class="session-info">
+                Session ID: <span id="session-id">Loading...</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="js/session.js"></script>
+    <script src="js/chat.js"></script>
+</body>
+</html>
