@@ -98,7 +98,10 @@ if web_path.exists():
     # Mount static files for CSS, JS, etc.
     app.mount("/css", StaticFiles(directory=str(web_path / "css")), name="css")
     app.mount("/js", StaticFiles(directory=str(web_path / "js")), name="js")
-    app.mount("/assets", StaticFiles(directory=str(web_path / "assets")), name="assets")
+
+    # Mount assets directory if it exists
+    if (web_path / "assets").exists():
+        app.mount("/assets", StaticFiles(directory=str(web_path / "assets")), name="assets")
 else:
     print(f"WARNING: Web directory not found at {web_path}")
 

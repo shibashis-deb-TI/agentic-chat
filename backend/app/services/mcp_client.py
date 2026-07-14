@@ -229,7 +229,7 @@ class MCPClient:
                     break
                 error_msg = line.decode().strip()
                 if error_msg:
-                    print(f"[MCP ERROR] {error_msg}")
+                    print(f"[MCP] {error_msg}")
             except Exception:
                 break
 

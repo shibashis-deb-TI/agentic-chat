@@ -1,10 +1,10 @@
 # NRG Electricity Enrollment - Agentic Chat
 
-An intelligent conversational agent for electricity enrollment powered by Claude AI and MCP (Model Context Protocol). This application guides customers through a 4-step enrollment process with address validation and service availability checks.
+An intelligent conversational agent for electricity enrollment powered by Google Gemini AI and MCP (Model Context Protocol). This application guides customers through a 4-step enrollment process with address validation and service availability checks.
 
 ## Features
 
-- **Conversational AI Agent**: Claude-powered agent guides customers through enrollment
+- **Conversational AI Agent**: Google Gemini-powered agent guides customers through enrollment
 - **Multi-step Process**: Language selection, customer info collection, address validation, service check
 - **MCP Tools**: Custom tools for address validation (SmartyStreets mock) and service availability (PJM market)
 - **Session Persistence**: 24-hour session TTL with Firestore, customers can resume anytime
@@ -18,7 +18,7 @@ An intelligent conversational agent for electricity enrollment powered by Claude
 [Browser] <--WebSocket--> [FastAPI Backend] <--stdio--> [MCP Server]
                                 |                           |
                                 v                           v
-                          [Claude API]                 [Firestore]
+                          [Gemini API]                 [Firestore]
 ```
 
 ### Components
@@ -29,7 +29,7 @@ An intelligent conversational agent for electricity enrollment powered by Claude
    - `save_session`, `get_session`, `update_session` - Firestore session management
 
 2. **FastAPI Backend** (`backend/`) - REST API and WebSocket server:
-   - Agent service orchestrating Claude conversations
+   - Agent service orchestrating Gemini conversations
    - MCP client for tool communication
    - Session management via Firestore
 
@@ -41,9 +41,13 @@ An intelligent conversational agent for electricity enrollment powered by Claude
 ## Prerequisites
 
 - Python 3.9+
-- Claude API key (from Anthropic)
-- Google Cloud Project with Firestore enabled
+- Google Gemini API key (free from [Google AI Studio](https://aistudio.google.com/))
+- Google Cloud Project with Firestore enabled (free tier available)
 - Service account key for Firestore
+
+## Quick Setup
+
+For detailed setup instructions, see [SETUP_GUIDE.md](./SETUP_GUIDE.md)
 
 ## Installation
 
@@ -82,7 +86,7 @@ cd ..
 Create `backend/.env` from the example:
 
 ```bash
-cp backend/.env.example backend/.env
+cp backend/.env backend/.env
 ```
 
 Edit `backend/.env` with your credentials:

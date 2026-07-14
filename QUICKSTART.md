@@ -42,7 +42,7 @@ cd ..
 
 ```bash
 # Copy environment template
-cp backend/.env.example backend/.env
+cp backend/.env backend/.env
 
 # Edit backend/.env with your values
 ```

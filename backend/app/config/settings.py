@@ -12,7 +12,7 @@ class Settings(BaseSettings):
     """Application settings from environment variables."""
 
     # API Keys
-    ANTHROPIC_API_KEY: str
+    GEMINI_API_KEY: str
 
     # Firestore configuration
     GOOGLE_APPLICATION_CREDENTIALS: str = ""

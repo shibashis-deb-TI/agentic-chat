@@ -31,6 +31,9 @@ ENV/
 *.env
 !.env.example
 
+## Firestore credentials
+/firestore
+
 # IDEs
 .vscode/
 .idea/

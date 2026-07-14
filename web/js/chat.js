@@ -22,6 +22,9 @@ window.addEventListener('DOMContentLoaded', async () => {
         currentSessionId = await getOrCreateSession();
         sessionIdElement.textContent = currentSessionId.substring(0, 8) + '...';
 
+        // Load existing conversation history
+        await loadConversationHistory(currentSessionId);
+
         // Connect to WebSocket
         connectWebSocket(currentSessionId);
 
